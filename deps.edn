@@ -8,7 +8,7 @@
  {;; the REPL server, and the client the tests talk to it with
   nrepl/nrepl   {:mvn/version "1.8.0"}
   ;; the settings and options, checked before anything opens
-  metosin/malli {:mvn/version "0.20.3"}}
+  metosin/malli {:mvn/version "0.20.4"}}
 
  :aliases
  {;; the tests:  clojure -X:test
